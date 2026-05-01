@@ -28,5 +28,3 @@ Struktur Project
 * Nama: M. Zaki Atthoriq
 * Nim:243303621243
 * prodi: Sistem Informasi
-* NIM: NIM Lo
-* Prodi: Prodi Lo
